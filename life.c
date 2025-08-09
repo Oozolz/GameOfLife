@@ -137,7 +137,6 @@ int main() {
   gol->height = 8 * 8;
   gol->cells = malloc(sizeof(char) * gol->width * gol->height);
   gol->cells_swap = malloc(sizeof(char) * gol->width * gol->height);
-
   for (int i = 0; i < gol->height * gol->width; i++) {
     gol->cells[i] = rand() % 256;
   }
